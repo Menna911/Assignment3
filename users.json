@@ -1,0 +1,37 @@
+{
+  "name": "assignment-3",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "start:dev": "node --watch main.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "undefined": {
+    "id": 1766168828910
+  },
+  "menna@mail.com": {
+    "id": 1766169023889,
+    "name": "menna",
+    "age": 25,
+    "email": "menna@mail.com"
+  },
+  "menna@test.com": {
+    "id": 1766169508673,
+    "name": "Menna",
+    "age": 22,
+    "email": "menna@test.com"
+  },
+  "ahmed@example.com": {
+    "id": 1766174863082,
+    "name": "Ahmed",
+    "age": 25,
+    "email": "ahmed@example.com"
+  }
+}
